@@ -195,7 +195,7 @@ Animations
 /* ==========================================================================
 Waypoinsts
 ========================================================================== */
-.wp1, .wp2, .wp3, .wp4, .wp5, .wp6, .wp7, .wp8, .wp9 {
+.wp3, .wp4, .wp5, .wp6 {
   visibility: hidden
 }
 .wp8, .wp9 {
@@ -285,7 +285,7 @@ Hero
 ========================================================================== */
 .hero {
   min-height: 750px;
-  background: url('../img/hero-min.jpg') center center;
+  background: url('../img/hero-min.jpg?v=d985c22f81') center center;
   -webkit-background-size: cover;
   -moz-background-size: cover;
   -o-background-size: cover;
